@@ -1,7 +1,7 @@
 ---
 title: "2.6 Working with Clients"
 teaching: 60
-exercises: 90
+exercises: 75
 ---
  
 :::::::::::::::::::::::::::::::::::::: questions
@@ -359,7 +359,7 @@ Now you've refined the product backlog, it's time to conduct your first Sprint P
 
 ## Group Exercise: Sprint Planning for Coffee Beans Analysis
 
-20 mins.
+15 mins.
 
 Conduct the Sprint Planning Meeting for Sprint 1 of the Coffee Beans Analysis Project.
 

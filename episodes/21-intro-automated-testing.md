@@ -1,6 +1,6 @@
 ---
 title: "2.1 Introduction to Automated Testing"
-teaching: 0
+teaching: 60
 exercises: 0
 ---
  

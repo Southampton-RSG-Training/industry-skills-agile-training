@@ -1,6 +1,6 @@
 ---
 title: "1.4 Estimation, Prioritisation, and Stakeholder Management"
-teaching: 0
+teaching: 60
 exercises: 0
 ---
  

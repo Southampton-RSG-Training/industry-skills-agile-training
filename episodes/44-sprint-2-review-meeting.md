@@ -1,7 +1,7 @@
 ---
 title: "4.4 Sprint 2 Review Meeting"
 teaching: 0
-exercises: 0
+exercises: 60
 ---
 
 :::::::::::::::::::::::::::::::::::::: questions 
@@ -42,7 +42,7 @@ You may find it useful to refer back to the [material on sprint reviews](32-spri
 
 ## Prepare for the Sprint Review
 
-Take 30 minutes to prepare for the Sprint 2 Review.
+Take 15 minutes to prepare for the Sprint 2 Review.
 
 - Prepare your demonstration and decide who will present each element
 - Write a structure (or agenda) for the meeting (including a short item on deciding a product name from the candidates)
@@ -60,7 +60,7 @@ Teams conduct the Sprint Review meeting with the clients (30 mins).
 
 ## Update Product Backlog
 
-Teams spend 15 minutes updating the Product Backlog (15 mins).
+Teams spend 10 minutes updating the Product Backlog (10 mins).
 
 :::::::::::::::::::::::::::::::::::::: keypoints
 

@@ -1,6 +1,6 @@
 ---
 title: "4.2 Sprint 2 Planning Meeting"
-teaching: 0
+teaching: 30
 exercises: 0
 ---
 
@@ -80,7 +80,7 @@ This process continues until all backlog items have been estimated.
 
 ::: challenge
 
-## Group Exercise: Play Scrum Poker
+## [Optional] Group Exercise: Play Scrum Poker
 
 20 mins.
 

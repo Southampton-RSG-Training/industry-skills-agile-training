@@ -1,6 +1,6 @@
 ---
 title: "4.1 Preparing Code for Release"
-teaching: 60
+teaching: 45
 exercises: 15
 ---
 

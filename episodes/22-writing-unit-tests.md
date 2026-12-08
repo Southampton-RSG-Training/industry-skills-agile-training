@@ -1,6 +1,6 @@
 ---
 title: "2.2 Writing Unit Tests"
-teaching: 0
+teaching: 30
 exercises: 0
 ---
  
