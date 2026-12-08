@@ -123,7 +123,7 @@
     <a id="search-button-nav" class="btn btn-primary" href="aio.html" role="button" aria-label="Search the All In One page">Search the All In One page</a>
   </div><!--/div.container-fluid -->
 </nav><aside class="col-md-12 lesson-progress"><div class="progress incubator">
-    <div class="progress-bar incubator" role="progressbar" style="width: 4%" aria-valuenow="4" aria-valuemin="0" aria-valuemax="100" aria-label="Lesson Progress">4%</div>
+    <div class="progress-bar incubator" role="progressbar" style="width: 8%" aria-valuenow="8" aria-valuemin="0" aria-valuemax="100" aria-label="Lesson Progress">8%</div>
   </div>
 </aside><div class="container">
       <div class="row">
@@ -551,7 +551,7 @@
       </div>
     </nav><main id="main-content" class="main-content"><div class="container lesson-content">
         <h1>2.5 Anatomy of an Agile Sprint</h1>
-        <p>Last updated on 2026-03-13 |
+        <p>Last updated on 2026-12-08 |
 
         <a href="https://github.com/Southampton-RSG-Training/industry-skills-agile-training/edit/main/episodes/25-anatomy-of-an-agile-sprint.md" class="external-link">Edit this page <i aria-hidden="true" data-feather="edit"></i></a></p>
 
@@ -670,47 +670,34 @@ this Sprint</li>
 hours for a one month Sprint, and should be shorter for shorter Sprints.
 Time-boxing the meeting keeps the discussion focussed and allows the
 Scrum Team to start making delivering value fast.</p>
-<div id="group-exercise-puppy-playdate-planner" class="callout challenge">
+<div id="group-exercise-coffee-shop-app" class="callout challenge">
 <div class="callout-square">
 <i class="callout-icon" data-feather="zap"></i>
 </div>
 <span class="callout-header">Challenge</span>
-<div id="group-exercise-puppy-playdate-planner" class="callout-inner">
-<h3 class="callout-title">Group Exercise: Puppy Playdate Planner</h3>
+<div id="group-exercise-coffee-shop-app" class="callout-inner">
+<h3 class="callout-title">Group Exercise: Coffee Shop App</h3>
 <div class="callout-content">
-<p>10 mins.</p>
-<p>Read the following scenario about the Puppy Playdate Planner app and
-discuss the questions at the end.</p>
-<p><strong>Sprint Planning Meeting Scenario</strong></p>
-<p>Imagine your Scrum Team is working on the Puppy Playdate Planner app.
-The Product Goal is: “Help puppy owners connect and organise playdates
-easily.”</p>
-<p>During Sprint Planning, the team agreed on this Sprint Goal: “Enable
-creation of puppy profiles and the functionality to search for nearby
-puppies.”</p>
-<p>They selected these Product Backlog items for the Sprint:</p>
-<ul><li>Puppy profiles (breed, age, personality, photo upload)</li>
-<li>Location-based search for nearby puppy owners</li>
-<li>Basic UI for profile creation and search results</li>
-</ul><p>The Developers planned these tasks:</p>
-<ul><li>Design user interface wireframes and mockups</li>
-<li>Develop backend APIs for profiles and search</li>
-<li>Implement photo upload and location filtering</li>
-<li>Write unit and integration tests</li>
-<li>Conduct peer reviews and usability testing</li>
-</ul><p>The Scrum Master noticed that the team did not discuss messaging or
-playdate scheduling features and expressed concern that the Product
-Owner hadn’t clarified their priority or timing.</p>
-<p>Some Developers were unsure how much work they could complete due to
-unfamiliarity with the photo upload and location technologies.</p>
-<p>The Scrum Master reminded the team to consider the Definition of Done
-and ensure the Increment would be fully integrated and tested.</p>
-<p><strong>Questions:</strong></p>
-<p><strong>1. Which aspects of the Sprint Planning Meeting went
-well?</strong></p>
-<p><strong>2. Which aspects of the Sprint Planning Meeting could be
-improved?</strong></p>
-</div>
+<p>5 mins</p>
+<p>Read the scenario and discuss the questions with your group.</p>
+<p>Scenario:</p>
+<p>A Scrum Team is building an app so customers can order coffee ahead
+of pickup.</p>
+<p>During Sprint Planning, the team agreed on this Sprint Goal: “Let
+customers order their coffee before arriving at the shop.”</p>
+<p>They selected one Product Backlog item for the Sprint: “Customers can
+build an order and pay in the app.”</p>
+<p>The Developers broke this into three tasks:</p>
+<ul><li>Build the menu and “add to order” screen</li>
+<li>Add a payment step</li>
+<li>Test the full ordering flow</li>
+</ul><p>While planning, one Developer mentioned they’d never built a payment
+feature before and weren’t sure how long it would take. The team moved
+on without addressing this.</p>
+<p>Questions:</p>
+<ul><li>What are some potential issues with how this was handled?</li>
+<li>What could the team have done instead?</li>
+</ul></div>
 </div>
 </div>
 <div id="accordionSolution1" class="accordion challenge-accordion accordion-flush">
@@ -720,34 +707,31 @@ improved?</strong></p>
 </button>
 <div id="collapseSolution1" class="accordion-collapse collapse" data-bs-parent="#accordionSolution1" aria-labelledby="headingSolution1">
 <div class="accordion-body">
-<p><strong>1. What aspects of the Sprint Planning went
-well?</strong></p>
-<ul><li>Clear Sprint Goal aligned with the Product Goal.</li>
-<li>Thoughtful breakdown of Product Backlog items into concrete
-tasks.</li>
-<li>Inclusion of testing and peer reviews highlights focus on
-quality.</li>
-<li>Scrum Master emphasised the Definition of Done, reinforcing
-standards.</li>
-<li>Open discussion of team capacity and challenges with new
-technologies.</li>
-</ul><p><strong>2. What aspects of this Sprint Planning Meeting could be
-improved?</strong></p>
-<ul><li>Discuss important features that will be developed in later sprints,
-such as messaging and scheduling, to make sure that they can be
-integrated into the current work.</li>
-<li>Check with the product owner on feature prioritisation and
-roadmap.</li>
-<li>Plan to manage risks related to unfamiliar technologies.</li>
-<li>Discuss dependencies for each task to make sure no developer is
-likely to become blocked.</li>
-<li>Form a mitigation strategy for uncertainties in capacity
-estimation.</li>
-<li>Express the Sprint Goal in terms of user outcomes, instead of
-focusing on features, for example: <em>“Allow puppy owners to create
-profiles and easily find playdate partners nearby to start
-connecting.”</em>
-</li>
+<p><strong>What are some potential issues with how this was
+handled?</strong></p>
+<ul><li>Time estimates may be unreliable if the developer has no experience
+with payment feature.</li>
+<li>It’s better to make a plan for potential issues during the Sprint
+Planning Meeting rather than when the actual issue arises.</li>
+<li>The developer will likely feel uncertain and unsupported at the
+start of the Sprint.</li>
+<li>If a Developer raises a concern and it’s brushed past, they may be
+less likely to speak up next time.</li>
+</ul><p><strong>What could the team have done instead?</strong></p>
+<ul><li>Pause and discuss it there and then</li>
+<li>Break the payment task down further, separating a research task
+(time-boxed investigation) from the actual build, so the unknown is
+isolated rather than baked into one big estimate.</li>
+<li>Pair the unfamiliar Developer with someone who has relevant
+experience, or bring in outside help/documentation review as part of the
+plan.</li>
+<li>**Adjust the plan or scope if the risk is significant e.g., agree
+that if the payment step turns out to be too complex, the team will
+de-scope to “menu and order building only” this Sprint and add payment
+next Sprint.</li>
+<li>Note it as a risk to watch, even if the team decides to proceed as
+planned so that the whole team (especially the Scrum Master) can watch
+for signs of trouble early rather than being surprised later.</li>
 </ul></div>
 </div>
 </div>
@@ -795,9 +779,15 @@ long.</p>
 <p>Assign the three other group members to developer roles: Developer 1,
 Developer 2, or Developer 3.</p>
 <p>Each developer should read the information under their section below
-but none of the others. This information may be important to others in
-the Scrum Team.</p>
-<p>During the meeting, the developers should exchange information so
+but none of the others. These notes for each developer are like words in
+a script for a performance - for your eyes only until you read them out
+(i.e. don’t discuss beforehand).</p>
+<p>During the meeting, each person should use their information to tell
+the rest of the team:</p>
+<ul><li>What you did yesterday</li>
+<li>What you plan to do today</li>
+<li>Anything that’s blocking you</li>
+</ul><p>During the meeting, the developers should exchange information so
 that all developers end the meeting with no blockers, a clear plan for
 their day and are aware of any dependencies or issues.</p>
 </div>
@@ -834,7 +824,8 @@ they could take.</li>
 </button>
 <div id="collapseSpoiler1" class="accordion-collapse collapse" data-bs-parent="#accordionSpoiler1" aria-labelledby="headingSpoiler1">
 <div class="accordion-body">
-<ul><li>I’m planning to develop a user interface for viewing user
+<ul><li>I’ve just come back from holiday.</li>
+<li>I’m planning to develop a user interface for viewing user
 information from our app. However, I can see that the API endpoint for
 fetching user information isn’t complete yet. Any idea when that will be
 ready? This is a high priority task.</li>
@@ -981,7 +972,7 @@ any links that you are not going to use.
   "url": "https://Southampton-RSG-Training.github.io/industry-skills-agile-training/25-anatomy-of-an-agile-sprint.html",
   "identifier": "https://Southampton-RSG-Training.github.io/industry-skills-agile-training/25-anatomy-of-an-agile-sprint.html",
   "dateCreated": "2026-12-08",
-  "dateModified": "2026-03-13",
+  "dateModified": "2026-12-08",
   "datePublished": "2026-12-08"
 }
 
