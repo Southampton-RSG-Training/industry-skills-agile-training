@@ -1,7 +1,7 @@
 ---
 title: "1.5 Collaborative Workflow: Branches and Merging Strategies"
-teaching: 0
-exercises: 10
+teaching: 75
+exercises: 0
 ---
  
 :::::::::::::::::::::::::::::::::::::: questions

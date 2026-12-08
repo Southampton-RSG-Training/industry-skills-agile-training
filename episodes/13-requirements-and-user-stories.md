@@ -1,6 +1,6 @@
 ---
 title: "1.3 User Stories and Capturing Project Requirements"
-teaching: 0
+teaching: 60
 exercises: 0
 ---
  

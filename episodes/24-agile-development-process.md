@@ -1,6 +1,6 @@
 ---
 title: "2.4 The Agile Development Process"
-teaching: 25
+teaching: 15
 exercises: 15
 ---
 

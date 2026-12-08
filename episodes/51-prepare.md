@@ -1,7 +1,7 @@
 ---
 title: "5.1 Prepare to Deliver"
 teaching: 25
-exercises: 35
+exercises: 155
 ---
 
 :::::::::::::::::::::::::::::::::::::: questions 
@@ -194,7 +194,7 @@ Given the small scale of the group project, feel free to embellish slightly!
 
 ## Group Exercise: Prepare your Presentation!
 
-90 mins.
+120 mins.
 
 As a group, prepare a short presentation that showcases what you have developed over the week,
 and how you've done it.

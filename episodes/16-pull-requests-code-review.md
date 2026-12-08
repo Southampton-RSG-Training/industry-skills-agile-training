@@ -1,7 +1,7 @@
 ---
 title: "1.6 Collaborative Workflow: Pull Requests and Code Reviews"
-teaching: 0
-exercises: 15
+teaching: 60
+exercises: 0
 ---
  
 :::::::::::::::::::::::::::::::::::::: questions

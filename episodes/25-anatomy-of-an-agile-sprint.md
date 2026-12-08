@@ -1,7 +1,7 @@
 ---
 title: "2.5 Anatomy of an Agile Sprint"
-teaching: 20
-exercises: 10
+teaching: 15
+exercises: 15
 ---
 
 ::: questions

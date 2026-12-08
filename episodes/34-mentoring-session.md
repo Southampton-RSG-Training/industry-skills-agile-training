@@ -1,7 +1,7 @@
 ---
 title: "3.4 Mentoring Session"
 teaching: 15
-exercises: 45
+exercises: 30
 ---
 
 :::::::::::::::::::::::::::::::::::::: questions 
@@ -151,7 +151,7 @@ so see it as an opportunity to leverage their experience and explore ways to do 
 
 :::::::::::::::::::::::::::::::::::::::  challenge
 
-## Group Exercise: Plan to Address your Weaknesses
+## [Optional] Group Exercise: Plan to Address your Weaknesses
 
 15 mins.
 

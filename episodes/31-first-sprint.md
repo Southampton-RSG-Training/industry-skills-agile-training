@@ -1,7 +1,7 @@
 ---
 title: "3.1 How to Conduct an Effective Sprint"
-teaching: 20
-exercises: 190
+teaching: 15
+exercises: 165
 ---
 
 :::::::::::::::::::::::::::::::::::::: questions 

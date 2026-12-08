@@ -1,6 +1,6 @@
 ---
 title: "2.3 Using Continuous Integration"
-teaching: 0
+teaching: 30
 exercises: 0
 ---
  

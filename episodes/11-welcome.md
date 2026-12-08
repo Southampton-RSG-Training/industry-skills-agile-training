@@ -1,7 +1,7 @@
 ---
 title: "1.1 Welcome to the Course"
-teaching: 0
-exercises: 0
+teaching: 15
+exercises: 15
 ---
  
 :::::::::::::::::::::::::::::::::::::: questions
