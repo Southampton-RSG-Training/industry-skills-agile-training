@@ -127,7 +127,7 @@ Possible backlog items include:
 
 ## Prepare for the Sprint Review
 
-It's important to plan the Sprint Review in advance. You'll have 30 minutes to plan before the Sprint Review later in this session.  As a rough structure your Sprint Review plan should include:
+It's important to plan the Sprint Review in advance. You'll have time to plan before the Sprint Review later in this session.  As a rough structure your Sprint Review plan should include:
 
 ### Structure for the Meeting
 
@@ -146,7 +146,7 @@ It's important to plan the Sprint Review in advance. You'll have 30 minutes to p
 
 ## Prepare for the Sprint Review
 
-Take 30 minutes to prepare for the Sprint 1 Review.
+Take 15 minutes to prepare for the Sprint 1 Review.
 
 - Prepare your demonstration and decide who will present each element
 - Write a structure (or agenda) for the meeting

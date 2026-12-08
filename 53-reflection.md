@@ -1,7 +1,7 @@
 ---
-title: "5.3 Reflection"
+title: "5.3 Celebration and Prize Giving"
 teaching: 0
-exercises: 0
+exercises: 60
 ---
 
 :::::::::::::::::::::::::::::::::::::: questions 

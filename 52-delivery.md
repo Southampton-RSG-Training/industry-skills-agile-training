@@ -1,7 +1,7 @@
 ---
-title: "5.2 Delivery Meeting"
+title: "5.2 Presentations"
 teaching: 0
-exercises: 0
+exercises: 120
 ---
 
 :::::::::::::::::::::::::::::::::::::: questions 
