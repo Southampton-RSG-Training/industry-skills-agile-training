@@ -300,6 +300,8 @@ They respond to the following questions:
 - Lessons learned about tagging releases on GitHub
 - How their own practices around documentation and releasing software changed with experience
 
+NB: they refer to a tool called MKDocs which assists with producing documentation which is being superceded by other alternatives, such as [Zensical](https://zensical.org/), due to issues around long-term maintenance. We'll be looking at Zensical, which is a compatible replacement for MKDocs, later in the lesson.
+
 ## Examining the Example Code
 
 Let's take a look at the example code, which resides in a single `eva_data_analysis.py` script by opening this in an editor.
@@ -448,95 +450,94 @@ For some good example READMEs, see [matiassingers' collection of Awesome README 
 
 ## Adding Supporting Technical Documentation
 
-[MKDocs](https://www.mkdocs.org/) generates project documentation as a static website from Markdown files. The website can then be hosted on GitHub Pages or other static site hosting services, providing a user-friendly interface for accessing the documentation.
+[Zensical](https://zensical.org/) generates project documentation as a static website from Markdown files. The website can then be hosted on GitHub Pages or other static site hosting services, providing a user-friendly interface for accessing the documentation. If you've come across MkDocs, it's a compatible replacement for that, but using MkDocs itself is generally no longer recommended due to [long-term maintenance issues](https://fpgmaas.com/blog/collapse-of-mkdocs/).
 
-We can install MKDocs package using `pip`. Here we also install a plugin `mkdocstrings`, which will be used later.
+We can install the Zensical package using `pip`. Here we also install a plugin `mkdocstrings`, which will be used later.
 We advise you to do this within a virtual environment you created before:
 
 ```bash
-python3 -m pip install mkdocs mkdocstrings[python]
+python3 -m pip install zensical mkdocstrings mkdocstrings[python]
 ```
 
-By default, `mkdocstrings` does not provide support for a specific language. Therefore, we specify `[python]` to install extra dependencies of `mkdocstrings` for Python language support.
+By default, `mkdocstrings` does not provide support for a specific language, so we specify `mkdocstrings[python]` to install Python language support for it.
 
-After installation, you can intialize a new MKDocs project in our Python project:
+After installation, you can intialize a new Zensical project in our Python project:
 
 ```bash
-python3 -m mkdocs new .
+python3 -m zensical new .
 ```
 
-This will create two files in your project: `mkdocs.yml` and `docs/index.md`. The first file `mkdocs.yml` is the configuration file for your documentation site. It serves as the central configuration hub for your MKDocs documentation. It tells MKDocs how to structure your documentation site, which plugins and themes to use,
-how to organize navigation, etc.
+This will create a few files: `zensical.toml`, `docs/index.md`, and `docs/markdown.md` to get us started. `zensical.toml` is the configuration file for your documentation site.
+It serves as the central configuration hub for your documentation.
 
-`docs/index.md` is the main page of your documentation. It is usually the landing page of your documentation site.
+`docs/index.md` is the main page of your documentation, and is typically the landing page of your documentation site.
+At the moment it contains some boilerplate guidance for using Zensical,
+along with some examples of how to structure markdown for it.
 
-Let's first look at the `mkdocs.yml` file. It is almost empty now. We can edit it with the following basic configurations:
+Let's first look at the `zensical.yml` file.
+This YAML file already contains a wealth of configuration, including:
 
-```yaml
-site_name: EVA Data Analysis
-
-nav:
-  - Overview: index.md
-
-plugins:
-  - search
-  - mkdocstrings
-```
+- `[project]` - high-level metadata about the project and site navigation links
+- `[project.theme]` - appearance, languages, layout, and features such as site searching
+- `[project.markdown_extensions]` - markdown extensions for things like enhanced formatting, syntax highlighting, and diagrams
 
 Here we give a name to our documentation site, `EVA Data Analysis`.
-We set up the navigation menu with one item `Overview` that links to `index.md`. We also enable two plugins, `search` to provide search functionality in the documentation site, and `mkdocstrings` to automatically generate API reference documentation from Python docstrings, which we will see later.
 
-We can try to render the documentation site locally and see what it looks like:
+We're also able to configure plugins within this file.
+You may recall we've installed the `mkdocstrings[python]` plugin,
+which will automatically generate API reference documentation from Python docstrings, which we will see later,
+But we should configure that now.
+At the end of this file, add the following:
 
-```bash
-python3 -m mkdocs serve
+```yaml
+[project.plugins.mkdocstrings.handlers.python]
+paths = ["."]  # Path to your Python source code
+inventories = ["https://docs.python.org/3/objects.inv"]
+
+[project.plugins.mkdocstrings.handlers.python.options]
+docstring_style = "sphinx"  # Options: "google", "numpy", "sphinx"
+inherited_members = true
+show_source = true
 ```
 
-This will start to build a local static documentation site and serve it at a local web server. 
+In the first group of settings, we're letting `mkdocstrings` know where our source tree is, and also where external documentation lives for Python so it can link to documentation on the Python standard library.
+The second set includes the docstring style we wish to use (`sphinx` in this case, also known as restructured text), 
+whether it should include inherited methods and attributes from parent classes,
+and whether it should include the implementation source code alongside the generated API documentation.
+
+We can render the documentation site locally and see what it looks like:
+
+```bash
+python3 -m zensical build
+python3 -m zensical serve
+```
+
+This will build a local static documentation site and serve it at a local web server. 
 By default, it will be available at `http://127.0.0.1:8000/`, which will also show in the terminal output.
 You can open this URL in your web browser to view the documentation site.
 
-The documentation site now consists of some default content about MKDocs. It is rendered from the `docs/index.md` file. Let's edit this file to add some relevant content about our project. For simplicity, we can borrow the content from our `README.md` file.
+The documentation site now consists of some default content about Zensical,
+and is rendered from the `docs/index.md` file.
 
-You can also add more pages to your documentation site by creating more Markdown files in the `docs/` directory, and update the `nav` section in `mkdocs.yml` to include these new pages. For example, we can create a new page for API (Application Programming Interface) reference documentation.
+You can also add more pages to your documentation site by creating additional Markdown files in the `docs/` directory, and update the `nav` property in `zensical.yml` to include these new pages. For example, we can create a new page for API (Application Programming Interface) reference documentation.
 
-An API reference documents the functions, classes, and methods provided by your software, along with their parameters, return values, and usage examples. This is particularly useful for understanding how to interact with your code programmatically. With `mkdocs` and `mkdocstrings` plugin, we can automatically generate API reference documentation from the docstrings in our Python code.
+An API reference documents the functions, classes, and methods provided by your software, along with their parameters, return values, and usage examples. This is particularly useful for understanding how to interact with your code programmatically. With the `mkdocstrings` plugin, we can automatically generate API reference documentation from the docstrings in our Python code.
 
 Let's first create `docs/api.md` with the following content:
 
 ```markdown
 # API Reference
 
-:::eva_data_analysis
+::: eva_data_analysis
 ```
 
-Apart from the title, there is only one line `:::eva_data_analysis` in this file.
+Apart from the title, there is only one line `::: eva_data_analysis` in this file.
 This is a special syntax provided by the `mkdocstrings` plugin to indicate that we want to generate API documentation for the `eva_data_analysis` module.
 The plugin will parse the docstrings in this module and generate the corresponding documentation.
 
-Now we can call `mkdocs serve` again to render the documentation site locally and check how the API reference page looks like.
+Now we can call `python3 -m zensical serve` again to render the documentation site locally and check how the API reference page looks like.
 
-Now we can see that all the functions defined in the `eva_data_analysis` module are automatically documented with their docstrings.
-
-And also configure `mkdocs.yml` to use `google` style docstring format for `mkdocstrings` plugin:
-
-```yaml
-site_name: EVA Data Analysis
-
-nav:
-  - Overview: index.md
-  - API Reference: api.md
-
-plugins:
-  - search
-  - mkdocstrings:
-      handlers:
-        python:
-          options:
-            docstring_style: google
-```
-
-Then we can render the documentation site locally again with `mkdocs serve`, the input parameters and return values of the `load_csv` function are now nicely formatted in a table.
+Once done, we can see that all the functions defined in the `eva_data_analysis` module are automatically documented with their docstrings.
 
 :::::::::::::::::::::::::::::::::::::::  challenge
 
@@ -544,7 +545,7 @@ Then we can render the documentation site locally again with `mkdocs serve`, the
 
 10 mins.
 
-Like GitHub repository READMEs, `mkdocs` documentation pages also use Markdown.
+Like GitHub repository READMEs, `zensical` documentation pages also use Markdown.
 Using the `README.md` as a reference,
 change the `docs/index.md` file to briefly reflect how to use the tool.
 Include brief sections on:
@@ -553,7 +554,7 @@ Include brief sections on:
 - Usage
 - Running tests
 
-Once complete, use `python3 -m mkdocs serve` to view and check your updated index file.
+Once complete, use `python3 -m zensical serve` to view and check your updated index file.
 
 ::::::::::::::::::::::::::::::::::::::::::::::::::
 
@@ -563,24 +564,15 @@ Do to this:
 - Commit the changes we made to the repository:
 
 ```bash
-git add mkdocs.yml docs/
-git commit -m "Add documentation with MKDocs"
+git add zensical.yml docs/
+git commit -m "Add documentation with Zensical"
 ```
 
-To deploy the documentation to GitHub Pages, you can use the following command:
-
-```bash
-python3 -m mkdocs gh-deploy
-```
-
-This command assumes you have access to the GitHub repository of the current project.
-It will automatically create a new branch called `gh-pages` in your repository,
-which will contain the static files of your documentation site, and push this branch to GitHub.
-
-Once built on GitHub, you can view the generated repository documentation by going to https://github-username.github.io/industry-skills-prepare-release/.
-
-![mkdocs documentation viewable in GitHub repository](fig/mkdocs-deploy.png)
-
+FIXME: add instructions to deploy on github io pages, making use of .github/workflow/docs.yml that has been created already for us, e.g.
+- Enable GitHub Actions under your repository's Settings -> Pages -> Source.
+- Configure site_url in zensical.toml.
+- Add any additional dependencies (e.g. mkdocstrings[python]) to the generated workflow.
+- Commit and push your changes.
 
 ## Tagging a Release in GitHub
 
@@ -659,6 +651,7 @@ but the principles here are transferrable and the important part is the continua
 - Reuse can occur at multiple levels, including code snippets, software components, architectural designs, entire systems, and documentation.
 - Reusable software should ideally be re-runnable, repeatable, reproducible, and ultimately reusable, meaning it is understandable, maintainable, and adaptable by others.
 - Documentation is essential for reuse, helping developers understand, trust, and modify software over time.
+- Tools such as Zensical can ease the burden of setting up, writing, and managing documentation.
 - Repository documentation, such as README files and supporting metadata helps users and contributors understand how to use and interact with a project.
 - Software licensing determines how code can be used, modified, and shared.
 - Creating software releases provides stable snapshots of a project, which improves reproducibility, distribution, and reuse by others.
